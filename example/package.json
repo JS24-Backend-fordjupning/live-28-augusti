@@ -1,0 +1,14 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "zip index.mjs.zip index.mjs responses/** && aws lambda update-function-code --function-name js24-get-pokemons --zip-file fileb://index.mjs.zip",
+    "deploy:windows": "tar -a -c -f index.mjs responses/** && aws lambda update-function-code --function-name js24-get-pokemons --zip-file fileb://index.mjs.zip"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
